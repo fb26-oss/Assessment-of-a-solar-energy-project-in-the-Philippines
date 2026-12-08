@@ -1,0 +1,11 @@
+id,category,risk,likelihood_1_5,impact_1_5,mitigation,owner,score,rating
+R1,Grid / transmission,Curtailment from NGCP congestion in Central Luzon,3,4,Early SIS/FS with NGCP; 2% base curtailment; BESS-ready layout,Developer,12,High
+R2,Revenue,GEA bid too low / not awarded,3,4,Bid >= break-even tariff + margin; fallback bilateral PPA with DU or RCOA buyer,Developer,12,High
+R3,Macro / FX,Peso depreciation raises USD-denominated capex,4,3,Lock EPC in PHP or hedge at NTP; PHP debt,Sponsor / lender,12,High
+R4,Finance,Higher interest rates (inflation 7%+),4,3,"Fixed-rate tranche, DFI/green bond, interest-rate swap",Lender,12,High
+R5,Construction,"EPC delay, typhoon season, cost overrun",3,3,"Fixed-price LSTK EPC, LDs, 5% contingency, dry-season civil works",EPC,9,Medium
+R6,Climate / physical,Typhoon wind loads and flooding,3,4,Structures rated per NSCP wind zone; elevated inverters; CAT insurance,Owner / insurer,12,High
+R7,Land / social,"Agricultural land conversion, tenant farmers, IP claims",3,3,"DAR conversion, FPIC where needed, agri-PV option, benefit-sharing",Developer,9,Medium
+R8,Regulatory,"Permit delays (ECC, LGU, ERC) despite EVOSS",3,2,Permit tracker; EVOSS filing; LGU engagement,Developer,6,Low
+R9,Technical,"Yield below P50 (soiling, heat, degradation)",2,3,On-site met station 12 months; bankable P50/P90 report; cleaning schedule,Owner,6,Low
+R10,Supply chain,Module trade restrictions / forced-labour screening,2,2,Diversified Tier-1 suppliers; traceability clauses,Procurement,4,Low

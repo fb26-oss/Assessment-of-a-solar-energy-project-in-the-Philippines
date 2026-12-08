@@ -1,0 +1,36 @@
+parameter,value,unit,category,source_or_rationale
+capacity_dc_mwp,50.0,MWp,Technical,Design choice; typical GEA ground-mount block
+dc_ac_ratio,1.25,x,Technical,Industry practice
+specific_yield_p50,1420.0,kWh/kWp/yr,Technical,Central Luzon GHI ~4.73 kWh/m2/day (UP Diliman AHP study) x tilt gain x PR 0.80
+p90_haircut,0.07,share,Technical,Typical inter-annual + model uncertainty
+degradation,0.005,/yr,Technical,Tier-1 mono PERC/TOPCon warranty
+availability,0.99,share,Technical,O&M contract guarantee
+curtailment,0.02,share,Technical,Luzon transmission congestion allowance
+project_life,25.0,yr,Technical,Module warranty horizon
+construction_months,14.0,months,Technical,Benchmark for 50 MWp in Luzon
+fx_php_usd,64.0,PHP/USD,Macro,"Spot ~PHP 64/USD, Dec 2026"
+capex_usd_per_wp,0.55,USD/Wp,Cost,PHP ~35M/MWp: within DOE range PHP 40-100M/MW lower bound area; above ACWA New Clark City floor USD 0.40M/MW
+opex_usd_per_kwp_yr,9.0,USD/kWp/yr,Cost,"O&M, security, monitoring"
+insurance_pct_capex,0.004,/yr,Cost,Property & BI cover
+land_lease_php_ha,60000.0,PHP/ha/yr,Cost,"Agricultural land, Nueva Ecija"
+land_ha,60.0,ha,Cost,~1.2 ha/MWp
+realty_tax_rate,0.015,/yr,Tax,RA 9513 special realty tax cap on equipment
+inverter_replace_yr,12.0,yr,Cost,Central/string inverter mid-life
+inverter_replace_usd_per_wp,0.03,USD/Wp,Cost,Replacement cost
+opex_escalation,0.04,/yr,Macro,Long-run PH CPI assumption
+tariff_gea,4.2,PHP/kWh,Revenue,Assumed bid below GEA-4 ground-mount cap PHP 4.4832/kWh
+tariff_escalation,0.0,/yr,Revenue,Conservative: flat nominal GET
+contract_years,20.0,yr,Revenue,GEA REPA term
+merchant_price,3.8,PHP/kWh,Revenue,"Post-contract WESM solar capture price, Luzon (low end of Aurora range)"
+ith_years,7.0,yr,Tax,RA 9513 income tax holiday
+cit_after_ith,0.1,share,Tax,RA 9513 preferential CIT
+debt_share,0.7,share,Finance,Maximum gearing (cap on sculpted debt)
+target_dscr,1.3,x,Finance,Sculpting DSCR on P50 CFADS
+interest_rate,0.095,/yr,Finance,PHP term loan; BSP policy rate ~5% + spread
+debt_tenor,15.0,yr,Finance,Local bank / DFI blend
+cost_of_equity,0.14,/yr,Finance,PH country risk + project premium
+grid_ef,0.6836,tCO2/MWh,Economic,"DOE NGEF 2015-2017, Luzon-Visayas CM (wind & solar)"
+carbon_value_usd,40.0,USD/tCO2,Economic,"Shadow carbon price, base case"
+social_discount,0.1,/yr,Economic,NEDA-style social discount rate
+jobs_construction,350.0,peak jobs,Economic,~7 jobs/MWp at peak
+jobs_operations,20.0,FTE,Economic,O&M + security

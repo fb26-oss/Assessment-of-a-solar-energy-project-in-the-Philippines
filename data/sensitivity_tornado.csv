@@ -1,0 +1,8 @@
+variable,low_minus20pct,high_plus20pct,swing
+Curtailment,0.1084,0.1049,0.0034
+Merchant price (yr 21-25),0.1027,0.1102,0.0076
+O&M cost,0.1182,0.0948,0.0234
+Interest rate,0.1297,0.0867,0.0431
+GEA tariff,0.0355,0.1939,0.1583
+Specific yield,0.0267,0.1951,0.1684
+Capex,0.2751,0.0584,0.2167
