@@ -2,7 +2,7 @@
 
 > **Pre-feasibility assessment: technical, financial, economic, environmental and risk analysis**
 > Author: Frédéric Bomba,  · January 2026
-> Status: illustrative case study. *Sikat Solar* is a hypothetical project; all inputs are public benchmarks documented in [`data/assumptions.csv`](data/assumptions.csv).
+> Status:  case study. *Sikat Solar* is a project; all inputs are public benchmarks documented in [`data/assumptions.csv`](data/assumptions.csv).
 
 ---
 
